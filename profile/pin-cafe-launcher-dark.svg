@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">&#29616;&#20195;&#12289;&#24320;&#28304;&#12289;&#36328;&#24179;&#21488;&#30340; Blue Archive &#31532;&#19977;&#26041;&#26700;&#38754;&#31471;&#21551;&#21160;&#22120;&#12290;A</tspan><tspan dy="1.2em" x="25">modern, open-source, cross-platform third-party desktop</tspan><tspan dy="1.2em" x="25">launcher for Blue Archive.</tspan>
+      <tspan dy="1.2em" x="25">Cafe Launcher：&#29616;&#20195;&#12289;&#24320;&#28304;&#12289;&#36328;&#24179;&#21488;&#30340; Blue Archive &#31532;&#19977;&#26041;</tspan><tspan dy="1.2em" x="25">&#26700;&#38754;&#31471;&#21551;&#21160;&#22120;&#12290;Cafe Launcher: A modern, open-source,</tspan><tspan dy="1.2em" x="25">cross-platform third-party desktop launcher for Blue Archive.</tspan>
     </text>
 
     <g transform="translate(30, 75)">
