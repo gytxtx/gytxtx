@@ -120,6 +120,18 @@
         >
           
     
+    <g data-testid="badge" class="badge" transform="translate(320, -18)">
+      <rect stroke-width="1" width="70" height="20" x="-12" y="-14" ry="10" rx="10"></rect>
+      <text
+        x="23" y="-5"
+        alignment-baseline="central"
+        dominant-baseline="central"
+        text-anchor="middle"
+      >
+        Archived
+      </text>
+    </g>
+  
 
     <text class="description" x="25" y="-5"> 
       <tspan dy="1.2em" x="25">&#20026; AI Agent &#25552;&#20379; Windows &#26700;&#38754;&#35266;&#23519;&#12289;UI &#25511;&#20214;&#26641;&#35299;&#26512;&#19982;&#20132;&#20114;</tspan><tspan dy="1.2em" x="25">&#33021;&#21147;&#12290; / Windows desktop observation and interaction CLI</tspan><tspan dy="1.2em" x="25">for AI agents.</tspan>
