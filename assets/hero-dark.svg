@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" fill="none" role="img" aria-label="你好，我是 KFACBT — Anyway, keep learning.">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="860" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#0f1522"/>
+      <stop offset="100%" stop-color="#0f1a2e"/>
+    </linearGradient>
+    <radialGradient id="glow-primary" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 30) rotate(25) scale(260 150)">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sky" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 190) rotate(-20) scale(280 160)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-text" x1="168" y1="52" x2="360" y2="87" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#60a5fa" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="859" height="219" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="860" height="220" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="860" height="220" fill="url(#dot-grid)"/>
+    <rect x="0" y="0" width="860" height="220" fill="url(#glow-primary)"/>
+    <rect x="0" y="0" width="860" height="220" fill="url(#glow-sky)"/>
+
+    <!-- Main title -->
+    <text x="44" y="84" class="sans" font-size="33" font-weight="700" fill="#e6edf3" letter-spacing="-0.3">
+      你好，我是 <tspan fill="url(#accent-text)">KFACBT</tspan>
+    </text>
+
+    <!-- Tagline -->
+    <text x="44" y="116" class="sans" font-size="15.5" font-weight="500" fill="#8b949e">
+      Anyway, keep learning.
+    </text>
+
+    <!-- Focus domain pills -->
+    <g transform="translate(44, 144)">
+      <rect x="0" y="0" width="102" height="28" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="51" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">跨平台桌面端</text>
+
+      <rect x="110" y="0" width="84" height="28" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="152" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">边缘 Web</text>
+
+      <rect x="202" y="0" width="108" height="28" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="256" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">Android / BLE</text>
+
+      <rect x="318" y="0" width="102" height="28" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="369" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">嵌入式墨水屏</text>
+    </g>
+
+    <!-- Right code card -->
+    <g transform="translate(520, 34)">
+      <rect x="0" y="0" width="296" height="152" rx="12" fill="#161b22" fill-opacity="0.92" stroke="#30363d" stroke-width="1"/>
+      <line x1="0" y1="30" x2="296" y2="30" stroke="#21262d" stroke-width="1"/>
+      <circle cx="16" cy="15" r="4" fill="#ff5f56"/>
+      <circle cx="30" cy="15" r="4" fill="#ffbd2e"/>
+      <circle cx="44" cy="15" r="4" fill="#27c93f"/>
+      <text x="280" y="19" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">profile.ts</text>
+
+      <text x="16" y="54" class="mono" font-size="11" fill="#484f58">1</text>
+      <text x="30" y="54" class="mono" font-size="11">
+        <tspan fill="#ff7b72">const</tspan><tspan fill="#e6edf3"> me = {</tspan>
+      </text>
+
+      <text x="16" y="75" class="mono" font-size="11" fill="#484f58">2</text>
+      <text x="30" y="75" class="mono" font-size="11">
+        <tspan fill="#8b949e">  handle: </tspan><tspan fill="#60a5fa">"gytxtx"</tspan><tspan fill="#e6edf3">,</tspan>
+      </text>
+
+      <text x="16" y="96" class="mono" font-size="11" fill="#484f58">3</text>
+      <text x="30" y="96" class="mono" font-size="11">
+        <tspan fill="#8b949e">  build: </tspan><tspan fill="#38bdf8">["Desktop", "Web", "IoT"]</tspan><tspan fill="#e6edf3">,</tspan>
+      </text>
+
+      <text x="16" y="117" class="mono" font-size="11" fill="#484f58">4</text>
+      <text x="30" y="117" class="mono" font-size="11">
+        <tspan fill="#8b949e">  stack: </tspan><tspan fill="#60a5fa">[".NET", "TS", "C++", "Kt"]</tspan><tspan fill="#e6edf3">,</tspan>
+      </text>
+
+      <text x="16" y="138" class="mono" font-size="11" fill="#484f58">5</text>
+      <text x="30" y="138" class="mono" font-size="11" fill="#e6edf3">};</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="219" rx="16" stroke="#30363d" stroke-width="1"/>
+</svg>

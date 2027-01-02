@@ -1,0 +1,200 @@
+name: Update README assets
+
+on:
+  schedule:
+    - cron: "20 19 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/readme-assets.yml"
+
+permissions:
+  contents: write
+
+env:
+  STATS_LIGHT: "bg_color=ffffff&title_color=2563eb&text_color=1f2328&icon_color=0284c7&ring_color=2563eb&border_color=d0d7de&border_radius=12"
+  STATS_DARK: "bg_color=0d1117&title_color=60a5fa&text_color=e6edf3&icon_color=38bdf8&ring_color=60a5fa&border_color=30363d&border_radius=12"
+  STREAK_LIGHT: "background=ffffff&border=d0d7de&border_radius=12&stroke=d0d7de&ring=2563eb&fire=2563eb&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=2563eb&sideLabels=59636e&dates=59636e"
+  STREAK_DARK: "background=0d1117&border=30363d&border_radius=12&stroke=30363d&ring=60a5fa&fire=60a5fa&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=60a5fa&sideLabels=8b949e&dates=8b949e"
+
+jobs:
+  update-readme-assets:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&locale=cn&${{ env.STATS_LIGHT }}
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate stats card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&locale=cn&${{ env.STATS_DARK }}
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&locale=cn&${{ env.STATS_LIGHT }}
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&locale=cn&${{ env.STATS_DARK }}
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=${{ github.repository_owner }}&locale=zh_Hans&${{ env.STREAK_LIGHT }}
+          path: profile/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate streak stats for dark mode
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=${{ github.repository_owner }}&locale=zh_Hans&${{ env.STREAK_DARK }}
+          path: profile/streak-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate OpenJBD card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=gytxtx&repo=OpenJBD&show_owner=true&${{ env.STATS_LIGHT }}
+          path: profile/pin-openjbd.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate OpenJBD card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=gytxtx&repo=OpenJBD&show_owner=true&${{ env.STATS_DARK }}
+          path: profile/pin-openjbd-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate InkSlip card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=gytxtx&repo=InkSlip&show_owner=true&${{ env.STATS_LIGHT }}
+          path: profile/pin-inkslip.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate InkSlip card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=gytxtx&repo=InkSlip&show_owner=true&${{ env.STATS_DARK }}
+          path: profile/pin-inkslip-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate midori-drive card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=gytxtx&repo=midori-drive&show_owner=true&${{ env.STATS_LIGHT }}
+          path: profile/pin-midori-drive.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate midori-drive card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=gytxtx&repo=midori-drive&show_owner=true&${{ env.STATS_DARK }}
+          path: profile/pin-midori-drive-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Enter The Nyangeon card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=SH-shinh&repo=Enter-The-Nyangeon&show_owner=true&${{ env.STATS_LIGHT }}
+          path: profile/pin-enter-the-nyangeon.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Enter The Nyangeon card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=SH-shinh&repo=Enter-The-Nyangeon&show_owner=true&${{ env.STATS_DARK }}
+          path: profile/pin-enter-the-nyangeon-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate website card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=bluearchive-cafe&repo=website&show_owner=true&${{ env.STATS_LIGHT }}
+          path: profile/pin-website.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate website card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=bluearchive-cafe&repo=website&show_owner=true&${{ env.STATS_DARK }}
+          path: profile/pin-website-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Cafe Launcher card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=bluearchive-cafe&repo=Cafe.Launcher.Avalonia&show_owner=true&${{ env.STATS_LIGHT }}
+          path: profile/pin-cafe-launcher.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Cafe Launcher card for dark mode
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=bluearchive-cafe&repo=Cafe.Launcher.Avalonia&show_owner=true&${{ env.STATS_DARK }}
+          path: profile/pin-cafe-launcher-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/github-contribution-grid-snake.svg?color_snake=2563eb
+            profile/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=60a5fa
+
+      - name: Publish generated assets to readme-assets branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          assets_dir="$(mktemp -d)"
+          cp -r profile "$assets_dir/profile"
+          rm -rf profile
+
+          git fetch origin readme-assets || true
+          if git show-ref --verify --quiet refs/remotes/origin/readme-assets; then
+            git switch --force-create readme-assets origin/readme-assets
+          else
+            git switch --orphan readme-assets
+          fi
+
+          git rm -rf . >/dev/null 2>&1 || true
+          cp -r "$assets_dir/profile" ./profile
+          touch .nojekyll
+
+          git add profile/*.svg .nojekyll
+          git commit -m "docs: update README generated assets" || exit 0
+          git push origin readme-assets
