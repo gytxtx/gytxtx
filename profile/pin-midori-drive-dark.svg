@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #2f80ed;
+            fill: #60a5fa;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,15 +22,15 @@
           }
           
     .description {
-      font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif;fill: #434d58;
+      font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif;fill: #e6edf3;
       
     }
-    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
+    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6edf3 }
     .badge { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; }
-    .badge rect { opacity: 0.2; stroke: #434d58 }
-    .badge text { fill: #434d58 }
+    .badge rect { opacity: 0.2; stroke: #e6edf3 }
+    .badge text { fill: #e6edf3 }
 
-    .stat { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434d58 }
+    .stat { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6edf3 }
     .stagger {
       opacity: 0;
       animation: fadeInAnimation 0.3s ease-in-out forwards;
@@ -38,7 +38,7 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #586069;
+      fill: #38bdf8;
       display: block;
     }
   
@@ -78,12 +78,12 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="4.5"
+          rx="12"
           height="99%"
-          stroke="#e4e2e2"
+          stroke="#30363d"
           width="399"
-          fill="#fffefe"
-          stroke-opacity="0"
+          fill="#0d1117"
+          stroke-opacity="1"
         />
 
         
@@ -109,7 +109,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >gytxtx/kagami-desktop</text>
+      >gytxtx/midori-drive</text>
     </g>
       </g>
     
@@ -120,30 +120,18 @@
         >
           
     
-    <g data-testid="badge" class="badge" transform="translate(320, -18)">
-      <rect stroke-width="1" width="70" height="20" x="-12" y="-14" ry="10" rx="10"></rect>
-      <text
-        x="23" y="-5"
-        alignment-baseline="central"
-        dominant-baseline="central"
-        text-anchor="middle"
-      >
-        Archived
-      </text>
-    </g>
-  
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">&#20026; AI Agent &#25552;&#20379; Windows &#26700;&#38754;&#35266;&#23519;&#12289;UI &#25511;&#20214;&#26641;&#35299;&#26512;&#19982;&#20132;&#20114;</tspan><tspan dy="1.2em" x="25">&#33021;&#21147;&#12290; / Windows desktop observation and interaction CLI</tspan><tspan dy="1.2em" x="25">for AI agents.</tspan>
+      <tspan dy="1.2em" x="25">&#23567;&#32511;&#32593;&#30424;：&#37096;&#32626;&#22312; Cloudflare Workers &#19978;&#30340;&#33258;&#25176;&#31649;&#32593;&#30424;，&#25903;</tspan><tspan dy="1.2em" x="25">&#25345;&#21407;&#29983; R2 &#21644; S3 &#20860;&#23481;&#23384;&#20648;，&#25552;&#20379;&#20844;&#24320;&#25991;&#20214;&#27983;&#35272;&#12289;&#29420;&#31435;&#31169;&#26377;&#31354;</tspan><tspan dy="1.2em" x="25">&#38388;&#21644;&#38480;&#26102;&#20998;&#20139;&#12290;</tspan>
     </text>
 
     <g transform="translate(30, 75)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#7355dd" />
-      <text data-testid="lang-name" class="gray" x="15">C#</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#3178c6" />
+      <text data-testid="lang-name" class="gray" x="15">TypeScript</text>
     </g>
-    </g><g transform="translate(39.500000190734866, 0)"><g transform="translate(0, 0)">
+    </g><g transform="translate(80.53999967575072, 0)"><g transform="translate(0, 0)">
       <svg
         class="icon"
         y="-12"
